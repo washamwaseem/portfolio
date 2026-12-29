@@ -4,6 +4,7 @@
   --hand:"Caveat",cursive;--scribble:"Kalam",cursive;--body:"Archivo",Arial,sans-serif;
   --shadow:5px 6px 0 var(--ink);
 }
+
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;color:var(--ink);font-family:var(--body);background:var(--paper);font-size:16px;line-height:1.6;background-image:radial-gradient(#171b460a .7px,transparent .7px);background-size:6px 6px}
