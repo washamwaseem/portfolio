@@ -1,94 +1,165 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f5eddd"><meta name="description" content="Washam Waseem — filmmaker, writer and digital media creative in Lahore.">
-<title>Washam Waseem | The Workbench</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Kalam:wght@400;700&family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"><script defer src="script.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff8e8">
+<title>Washam Waseem — Ideas in Motion!</title>
+<meta name="description" content="A hand-drawn tour of Washam Waseem's filmmaking, animation, design and creative direction.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Caveat:wght@400;500;600;700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
 </head>
 <body>
-<a class="skip" href="#work">Skip to projects</a>
-<header class="mast">
-<a class="signature" href="#home">Washam <span>Waseem</span><i>.</i></a>
-<nav aria-label="Main navigation"><a href="#process">Process</a><a href="#work">Selected work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-<span class="issue">LAHORE · VOL. 01</span>
+<a class="skip" href="#work">Skip to my work</a>
+<svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+ <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".027" numOctaves="3" seed="7" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="1.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+ <g id="stick"><circle cx="0" cy="-49" r="17" fill="#fff8e8"/><path d="M-6 -53h1M6 -53h1M-7 -43q7 6 14-1M0 -32V13M0 -20L-30 -2M0 -20L24 -5M0 13L-21 48M0 13L23 48" fill="none" stroke-linecap="round"/><path d="M-14 -61l7-10 5 8 7-8 6 10" fill="none"/></g>
+ <g id="star"><path d="M0-16L4-4 16 0 4 4 0 16-4 4-16 0-4-4Z" fill="#ffdb49" stroke="#171b46" stroke-width="2"/></g>
+</defs>
+</svg>
+<header class="top" id="top">
+<a class="wordmark" href="#home" aria-label="Washam Waseem home">Washam<span>!</span><small>WASEEM</small></a>
+<nav aria-label="Main navigation"><a href="#journey">My process</a><a href="#work">My work</a><a href="#rakh">Rakh</a><a href="#toolbox">Toolbox</a><a href="#about">About me</a></nav>
+<a class="top-contact" href="#contact">Say hi! :3</a>
 </header>
-<main id="home">
-<section class="hero wrap" aria-labelledby="title">
-<div class="intro">
-<span class="eyebrow"><span class="dot"></span> A CREATIVE PORTFOLIO / 2027</span>
-<h1 id="title">Ideas in<br><em>motion.</em></h1>
-<p class="lede">I'm Washam Waseem, a writer, filmmaker and digital media creative. I work where words, images and technology meet.</p>
-<p class="hand">From the first scribble to the final frame.</p>
-<a class="primary" href="#work">Explore the work <span>↘</span></a>
+<main>
+<section class="hero" id="home">
+<div class="hero-art" aria-hidden="true">
+<svg viewBox="0 0 1100 540" preserveAspectRatio="xMidYMid meet">
+<path class="hero-frame" d="M45 45Q550 27 1055 47L1062 484Q552 497 38 482Z" stroke="#171b46" stroke-width="3" stroke-dasharray="9 5" fill="none"/>
+<path d="M75 84h41M75 84v42M1025 84h-41M1025 84v42M75 448h41M75 448v-42M1025 448h-41M1025 448v-42" fill="none" stroke="#ed4962" stroke-width="4" stroke-linecap="round"/>
+<g class="hero-doodles" stroke="#171b46" fill="none" stroke-linecap="round" stroke-width="3" filter="url(#rough)">
+<path d="M105 166q31-38 53 0t46 0M923 185q22-44 62-25-12 43-62 25zM954 171l13 13"/>
+<path d="M107 369l13-38 12 39M115 352l12 0M986 322l18 15-18 15-20-15z"/>
+<use href="#star" transform="translate(190 88)"/><use href="#star" transform="translate(924 412) scale(1.2)"/><use href="#star" transform="translate(1010 256) scale(.7)"/>
+<path d="M274 450q18-24 49-11m-35-15l-14 26 26 3M827 83q19 31 45 15m-8-17l8 17-19 7"/>
+</g>
+<g class="walker-track" stroke="#171b46" stroke-width="3.8" stroke-linecap="round" fill="none">
+ <g class="walker-bob">
+  <circle cx="0" cy="-49" r="17" fill="#fff8e8"/>
+  <path d="M-6-53h1M6-53h1M-7-43q7 6 14-1M-14-61l7-10 5 8 7-8 6 10M0-32V13"/>
+  <path class="walk-arm a" d="M0-20L-27 3"/><path class="walk-arm b" d="M0-20L28 1"/>
+  <path class="walk-leg a" d="M0 13L-24 49"/><path class="walk-leg b" d="M0 13L24 49"/>
+  <path class="walk-scarf" d="M1-28q-23 6-45-2l-14 9-15-6" stroke="#ed4962" stroke-width="6"/>
+ </g>
+</g>
+<path d="M50 470q310-5 1000 1" stroke="#171b46" stroke-width="2" stroke-dasharray="3 8" fill="none"/>
+</svg>
 </div>
-<div class="desk" aria-label="Interactive illustration of a filmmaker's desk">
-<div class="tape"></div>
-<div class="slate" aria-hidden="true"><div class="clap"></div><div class="slate-body"><span>PRODUCTION</span><strong>THE WORKBENCH</strong><div><span>DIR. W. WASEEM</span><span>TAKE 01</span></div></div></div>
-<div class="notebook">
-<div class="rings">○ ○ ○ ○ ○ ○ ○</div>
-<div class="notebook-inner"><span class="eyebrow">FIELD NOTES / PAGE 001</span><h2>What if the<br>frame is wrong?</h2>
-<svg class="desk-sketch" viewBox="0 0 320 170" role="img" aria-label="Sketch of a single figure in a camera frame, with other people beyond the frame">
-<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 7L7 0" stroke="#9e9078" stroke-width=".6"/></pattern></defs>
-<path d="M20 142Q155 130 300 143M35 20L285 24 290 133 32 129Z" stroke="#262820" fill="none" stroke-width="2"/><path d="M98 34H220V123H98Z" stroke="#b23a2d" fill="none" stroke-dasharray="5 5" stroke-width="2"/>
-<g fill="none" stroke="#22271e" stroke-width="2.4" stroke-linecap="round"><circle cx="160" cy="65" r="15"/><path d="M160 80L160 109M136 99L160 86 180 96M160 109L145 132M160 109L178 131"/><circle cx="65" cy="78" r="10"/><path d="M65 89V114L55 132M65 114L77 132M50 102L65 92 80 104"/><circle cx="254" cy="78" r="10"/><path d="M254 89V114L243 132M254 114L266 132M240 104L254 92 268 104"/></g>
-<path d="M229 29Q264 7 296 19M289 12L298 19 288 24" stroke="#b23a2d" stroke-width="2" fill="none"/>
-</svg><p class="hand note">There's always more outside the frame.</p></div>
+<div class="hero-copy">
+<p class="hand hero-label">a little corner of the internet, made by me</p>
+<h1>Ideas <em>in</em><br><span class="motion-title">motion<span class="bang">!</span></span></h1>
+<p>Hi, I'm <strong>Washam Waseem.</strong> I write, make films, design things and find ways to make ideas feel real.</p>
+<div class="hero-actions"><a class="big-btn" href="#journey">Come along! <span>↘</span></a><a href="#work" class="text-link">Just show me the work :D</a></div>
 </div>
-<div class="sticky"><span class="pin"></span><span class="hand">write.<br>shoot.<br>edit.<br>repeat.</span></div>
-<div class="desk-caption">FIG. 01 / THE IDEA DESK</div>
-</div>
+<span class="hero-side hand">no boring CV energy allowed →</span>
+<button class="replay" id="replay" type="button" aria-label="Replay opening animation">↻ replay</button>
+<div class="hero-stamp"><span>LAHORE</span><span>PAKISTAN</span><span>2027</span></div>
 </section>
-<section class="process wrap" id="process">
-<div class="section-head"><div><span class="eyebrow">01 / HOW I WORK</span><h2>Every project begins<br>with a question.</h2></div><p>Turn the pages of my process. Each stage changes how an idea becomes an experience.</p></div>
-<div class="process-book">
-<div class="tabs" role="tablist" aria-label="Filmmaking phases">
-<button role="tab" id="tab-0" aria-controls="phase" aria-selected="true" tabindex="0" data-phase="0"><span>01</span> Pre-production</button>
-<button role="tab" id="tab-1" aria-controls="phase" aria-selected="false" tabindex="-1" data-phase="1"><span>02</span> Production</button>
-<button role="tab" id="tab-2" aria-controls="phase" aria-selected="false" tabindex="-1" data-phase="2"><span>03</span> Post-production</button>
-</div>
-<div class="phase" id="phase" role="tabpanel" aria-labelledby="tab-0" tabindex="0">
-<div class="phase-art"><span class="mini-label">PROCESS SKETCH / 01</span><div id="phase-drawing"></div><span class="hand" id="phase-note">Start with what you notice.</span></div>
-<div class="phase-copy"><span class="eyebrow" id="phase-count">01 / PRE-PRODUCTION</span><h3 id="phase-title">An observation becomes a story.</h3><p id="phase-text">I begin with a question about how people see themselves and the world. Writing, research and visual experimentation become the first building blocks.</p><ul id="phase-list"></ul><div class="phase-nav"><button id="previous" type="button" aria-label="Previous phase">←</button><span id="page-number">1 / 3</span><button id="next" type="button" aria-label="Next phase">→</button></div></div>
-</div>
-</div>
+<section id="journey" class="journey" aria-labelledby="journey-title">
+<div class="section-intro"><span class="chapter">01 / THE MAKING OF THINGS</span><h2 id="journey-title">Let's make<br><em>something!</em></h2><p class="hand">Every idea has its own little adventure. Move through mine ↓</p></div>
+<div class="journey-shell">
+<nav class="stage-tabs" aria-label="Filmmaking phases">
+<button type="button" data-go="pre" class="active"><span>01</span> Pre-production</button>
+<button type="button" data-go="production"><span>02</span> Production</button>
+<button type="button" data-go="post"><span>03</span> Post-production</button>
+</nav>
+<ol class="journey-path">
+<li class="act pre" id="pre">
+<div class="act-copy"><span class="chapter">ACT I · THE NOTEBOOK</span><h3>It starts with<br>a <em>scribble.</em></h3><p>I write and brainstorm. I turn observations into stories, concepts into visual plans, and a mess of little ideas into something we can actually make.</p><ul class="scribble-list"><li>Writing, poetry and screenwriting</li><li>Concepts, research and creative ideation</li><li>Storyboards, moodboards and shot lists</li><li>Campaign concepts and visual identity</li></ul><a class="hand ink-link" href="#work">see what these ideas became ↘</a></div>
+<div class="act-scene pre-scene">
+<svg class="scene-svg" viewBox="0 0 640 410" role="img" aria-label="Hand-drawn writer at a desk surrounded by a notebook, pencil and scattered ideas">
+<rect x="18" y="25" width="604" height="360" rx="29" fill="#fce274" stroke="#171b46" stroke-width="3"/>
+<path d="M28 70l580-3M28 344l581-3" stroke="#171b46" stroke-width="2" stroke-dasharray="4 8" fill="none"/>
+<g stroke="#171b46" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round" filter="url(#rough)">
+<path d="M80 271H560L546 295H94Z" fill="#fff8e8"/><path d="M115 295l-7 65M524 295l7 65" fill="none"/>
+<g class="desk-person"><use href="#stick" transform="translate(184 212) scale(1.04)" fill="none"/><path d="M186 190L235 234 267 234" fill="none"/></g>
+<g class="notebook-open"><path d="M274 220l105-18 91 25-1 42-90-18-105 20z" fill="#fff8e8"/><path d="M379 202v49M288 235l72-13M288 248l72-13M395 222l54 13M395 236l54 13" fill="none"/></g>
+<g class="pencil"><path d="M287 207l65-65 9 9-65 66-15 6z" fill="#ee4963"/><path d="M281 223l6-8 2 5z" fill="#171b46"/></g>
+<g class="idea-bubble" id="idea-bubble"><path d="M343 70q40-29 77 0 20 15-4 44-20 15-42 13l-23 19 4-25q-35-16-12-51z" fill="#fff8e8"/><text x="380" y="101" text-anchor="middle" font-family="Caveat,cursive" font-size="30" fill="#2237e6" stroke="none">what if?</text></g>
+<g class="idea-spark" fill="#ed4962"><use href="#star" transform="translate(479 103)"/><use href="#star" transform="translate(139 104) scale(.8)"/><path d="M500 194l28-22 21 27-22 21z" fill="#ff93c3"/></g>
+<path d="M85 158q24-28 45-9M495 139l46 24" fill="none" stroke="#ed4962" stroke-dasharray="4 7"/>
+</g>
+<text x="35" y="50" font-size="16" font-family="Caveat,cursive" fill="#171b46">brainstorm in progress...</text>
+</svg>
+<div class="scene-toolbar"><button type="button" class="action-btn" id="brainstorm">✎ Make an idea!</button><span id="idea-text" class="hand" aria-live="polite">A question is usually the beginning.</span></div>
+</div></li>
+<li class="act production" id="production">
+<div class="act-copy"><span class="chapter">ACT II · THE FILM SET</span><h3>Okay, let's<br><em>shoot!</em></h3><p>I can direct, produce, coordinate a full shoot and appear on screen. I like being involved, from the tiniest detail to the moment the camera starts rolling.</p><ul class="scribble-list"><li>Direction and production planning</li><li>Location booking, models and crew</li><li>Photography and video production</li><li>Performance and on-screen work</li></ul><a class="hand ink-link" href="#rakh">a whole year of this at Rakh ↘</a></div>
+<div class="act-scene film-scene">
+<svg class="scene-svg" viewBox="0 0 640 410" role="img" aria-label="Animated hand-drawn film set with a camera, lights and director">
+<rect x="18" y="25" width="604" height="360" rx="29" fill="#ff9bc4" stroke="#171b46" stroke-width="3"/>
+<g stroke="#171b46" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" filter="url(#rough)">
+<path d="M36 345Q320 330 602 345" fill="none" stroke-dasharray="5 9"/>
+<path d="M125 152L87 150 81 95 120 98zM103 151l-8 165M95 316l-37 29M95 316l40 29" fill="#fff8e8"/>
+<path class="light-beam" d="M125 105L480 183 480 285 125 152Z" fill="#ffdf4e" opacity=".28" stroke="none"/>
+<g class="film-camera"><rect x="196" y="172" width="113" height="71" rx="8" fill="#2639e5"/><path d="M309 188l45-22v83l-45-23z" fill="#fff8e8"/><circle cx="218" cy="149" r="24" fill="#fff8e8"/><circle cx="272" cy="149" r="24" fill="#fff8e8"/><path d="M253 243v80M253 280l-55 65M253 280l56 65" fill="none"/><circle cx="211" cy="188" r="4" class="rec-light" fill="#ed4962"/></g>
+<use href="#stick" transform="translate(449 243) scale(1.35)" fill="none"/>
+<path class="camera-frame" d="M371 112h185v198H371z" stroke="#ed4962" stroke-dasharray="8 7" fill="none"/>
+<g class="clapper"><rect x="33" y="245" width="88" height="58" rx="3" fill="#fff8e8"/><path d="M33 242H121V254H33Z" fill="#171b46"/><path d="M34 242l17 12M60 242l17 12M86 242l17 12" stroke="#fff8e8"/></g>
+<use href="#star" transform="translate(538 79)"/><use href="#star" transform="translate(398 82) scale(.7)"/>
+</g>
+<text x="36" y="53" font-size="17" font-family="Caveat,cursive" fill="#171b46">quiet on set!</text>
+<text id="rec-svg" x="536" y="53" font-size="16" font-family="monospace" fill="#a01535">STBY</text>
+</svg>
+<div class="scene-toolbar"><button type="button" class="action-btn" id="roll-camera" aria-pressed="false">● Roll camera!</button><span class="hand" id="camera-text" aria-live="polite">Ready when you are.</span></div>
+</div></li>
+<li class="act post" id="post">
+<div class="act-copy"><span class="chapter">ACT III · THE EDITING ROOM</span><h3>Finding the<br><em>rhythm.</em></h3><p>Editing isn't just arranging footage. It's finding the right rhythm, exploring different visual languages and making the viewer feel what the story needs them to feel.</p><ul class="scribble-list"><li>Video editing and motion graphics</li><li>Rotoscoping, stop motion and cut-out animation</li><li>Colour grading, compositing and visual storytelling</li><li>Campaign rollouts and creative post-production</li></ul><a class="hand ink-link" href="#toolbox">my favourite tools ↘</a></div>
+<div class="act-scene edit-scene">
+<svg class="scene-svg" viewBox="0 0 640 410" role="img" aria-label="Hand drawn editing monitor showing a film scene and timeline">
+<rect x="18" y="25" width="604" height="360" rx="29" fill="#b8bfff" stroke="#171b46" stroke-width="3"/>
+<g stroke="#171b46" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round" filter="url(#rough)">
+<rect x="76" y="65" width="488" height="275" rx="14" fill="#171b46"/><rect x="92" y="82" width="456" height="176" rx="4" fill="#fff8e8"/>
+<g id="editor-image" clip-path="url(#screen-clip)"><defs><clipPath id="screen-clip"><rect x="93" y="83" width="454" height="174" rx="3"/></clipPath></defs>
+<rect x="94" y="84" width="452" height="172" fill="#add6f5" stroke="none"/>
+<circle id="edit-sun" cx="468" cy="112" r="30" fill="#ffd944" stroke="none"/><path d="M94 205V131l97-20v94M190 205v-56l64-13v69M449 205v-81l98-18v99" fill="#f68a91"/><path d="M94 205h452v52H94" fill="#fbcc77" stroke="none"/>
+<g id="edit-figure"><use href="#stick" transform="translate(316 191) scale(.92)" fill="none"/></g>
+<path d="M94 205H546" stroke-width="2" fill="none"/>
+</g>
+<rect x="94" y="274" width="454" height="44" rx="4" fill="#fff8e8"/><path d="M100 296h443" fill="none"/>
+<rect x="102" y="283" width="116" height="10" fill="#ed4962"/><rect x="222" y="283" width="154" height="10" fill="#ffdb49"/><rect x="380" y="283" width="158" height="10" fill="#8192ff"/>
+<path d="M103 306l15-6 13 7 15-7 14 6 18-8 13 7 14-5 15 6 14-7 16 6 13-9 14 8 15-6 11 6 18-7 14 5 15-4 12 6 20-7 13 5 15-6 16 7 17-6 17 6 16-7 18 6 12-6 15 6 10-4" stroke="#2237e6" stroke-width="2" fill="none"/>
+<path id="edit-playhead" d="M102 270v53" stroke="#ed4962" stroke-width="4"/>
+<path d="M292 341v26M348 341v26M253 367h134" fill="none" stroke-width="6"/>
+</g>
+<text x="37" y="51" font-size="16" font-family="Caveat,cursive" fill="#171b46">a whole universe in the timeline</text>
+</svg>
+<div class="scene-toolbar edit-controls"><label for="scrub" class="hand">scrub the timeline!</label><input id="scrub" type="range" min="0" max="100" value="0"><button type="button" class="action-btn" id="grade-btn">Change the mood ↻</button><span id="grade-name" class="hand" aria-live="polite">original colours</span></div>
+</div></li>
+</ol></div>
 </section>
-<section class="work wrap" id="work">
-<div class="section-head"><div><span class="eyebrow">02 / SELECTED WORK</span><h2>From the archive.</h2></div><p>Five projects, across film, animation and creative direction. Select a case file to explore the work and my role.</p></div>
-<div class="filters" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all" aria-pressed="true">All work</button><button class="filter" data-filter="film" aria-pressed="false">Film</button><button class="filter" data-filter="animation" aria-pressed="false">Animation</button><button class="filter" data-filter="campaign" aria-pressed="false">Creative direction</button></div>
-<div id="projects" class="project-grid"></div>
+<section id="work" class="work">
+<div class="section-intro"><span class="chapter">02 / THINGS I'VE MADE</span><h2>My little<br><em>film universe.</em></h2><p>Films, animation, experiments and moments when I found myself on the other side of the camera.</p></div>
+<div class="filters" role="group" aria-label="Filter creative projects"><button data-filter="all" aria-pressed="true">Everything!</button><button data-filter="film" aria-pressed="false">Films</button><button data-filter="animation" aria-pressed="false">Animation</button><button data-filter="performance" aria-pressed="false">On screen</button></div>
+<div class="film-reel"><div class="film-strip" aria-hidden="true"></div><div id="projects" class="project-grid"></div><div class="film-strip" aria-hidden="true"></div></div>
 </section>
-<section class="experiment wrap" id="experiment">
-<div class="section-head"><div><span class="eyebrow">03 / AN INTERACTIVE STUDY</span><h2>Who is the<br><em>main character?</em></h2></div><p>A visual experiment from my thesis concept. Change the lens and notice whose stories become visible.</p></div>
-<div class="lab"><div class="viewfinder" id="viewfinder">
-<svg viewBox="0 0 760 410" role="img" aria-labelledby="vf-title"><title id="vf-title">Illustrated documentary scene with Musa and other characters seated in chairs</title>
-<rect width="760" height="410" fill="#ddd1b8"/><path d="M0 330Q380 350 760 330M20 90H740" stroke="#8d8b77" stroke-width="2" stroke-dasharray="5 8"/>
-<g id="scene" stroke="#272b24" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<g transform="translate(66 164)"><rect x="-10" y="82" width="72" height="58" rx="5"/><path d="M-5 140L-10 185M57 140L62 185"/><circle cx="25" cy="27" r="19" fill="#b7b79b"/><path d="M25 46L24 100 5 135M24 100L48 135M3 75L24 56 49 81"/></g>
-<g transform="translate(188 172)"><rect x="-10" y="80" width="72" height="58" rx="5"/><path d="M-5 138L-10 182M57 138L62 182"/><circle cx="25" cy="26" r="18" fill="#cfac84"/><path d="M25 44L24 99 9 130M24 99L49 132M7 73L24 54 47 77"/></g>
-<g transform="translate(355 137)"><rect x="-20" y="100" width="90" height="72" rx="6"/><path d="M-11 172L-17 220M61 172L66 220"/><circle cx="25" cy="34" r="27" fill="#b23a2d" stroke="#272b24"/><path d="M25 61L25 127 3 170M25 127L55 170M-5 95L25 70 59 96"/></g>
-<g transform="translate(505 172)"><rect x="-10" y="80" width="72" height="58" rx="5"/><path d="M-5 138L-10 182M57 138L62 182"/><circle cx="25" cy="26" r="18" fill="#b7b79b"/><path d="M25 44L24 99 9 130M24 99L49 132M7 73L24 54 47 77"/></g>
-<g transform="translate(632 164)"><rect x="-10" y="82" width="72" height="58" rx="5"/><path d="M-5 140L-10 185M57 140L62 185"/><circle cx="25" cy="27" r="19" fill="#cfac84"/><path d="M25 46L24 100 5 135M24 100L48 135M3 75L24 56 49 81"/></g>
-</g></svg>
-<div class="rec"><span>● REC</span><span>00:00:01</span></div><div class="corners"></div>
-</div>
-<div class="lab-controls"><div class="lens-group" role="group" aria-label="Choose a camera lens"><button aria-pressed="true" data-lens="1">1× <small>Subject</small></button><button aria-pressed="false" data-lens="wide">0.5× <small>Context</small></button></div><p id="lens-caption" aria-live="polite">The frame seems to belong to Musa. We see what he believes matters.</p></div></div>
+<section class="rakh" id="rakh">
+<div class="section-intro"><span class="chapter">03 / MY CREATIVE DIRECTION</span><h2>Meet the work<br>behind <em>Rakh.</em></h2><p>For a whole year, I have independently managed the creative and marketing practice of a Pakistani streetwear brand. Not one campaign. The whole process.</p><a class="text-link" href="https://www.instagram.com/rakhofficial.pk/" target="_blank" rel="noopener noreferrer">Visit Rakh's Instagram ↗</a></div>
+<div class="rakh-board">
+<div class="rakh-note"><span class="hand">from an idea to the actual thing!</span><h3>It's all connected.</h3><p>Click any part of the shoot-and-campaign journey. Every step is something I manage.</p><div id="rakh-steps" class="rakh-steps" role="group" aria-label="Creative direction workflow"></div></div>
+<div class="rakh-stage" id="rakh-stage" aria-live="polite"></div></div>
+<div class="mentorship"><span class="doodle-star" aria-hidden="true">✶</span><div><h3>And I teach, too!</h3><p>I trained and mentored interns at Rakh in marketing and design, connecting real creative work with campaign storytelling, brand voice, shoot planning and audience engagement.</p></div></div>
 </section>
-<section class="about wrap" id="about">
-<div class="section-head"><div><span class="eyebrow">04 / BEHIND THE WORK</span><h2>More than one medium.</h2></div><p>My practice moves between storytelling, visual communication, research and technology.</p></div>
-<div class="about-grid">
-<article class="paper"><span class="eyebrow">EDUCATION</span><h3>Learning by making.</h3><p>BS Digital Communication and Media Technology, Government College University, Lahore. Expected graduation: 2027.</p><p>Creative practice: screenwriting, film direction, photography, rotoscoping, stop motion and cut-out animation.</p><span class="hand">Always a student of the image.</span></article>
-<article class="paper"><span class="eyebrow">MENTORSHIP & CREATIVE DIRECTION</span><h3>Making ideas work for people.</h3><p>Independent marketing and creative lead for Rakh since December 2025, managing campaigns, content, shoots and digital production. Also trained interns in marketing and design through the brand's internship program.</p><a href="https://www.instagram.com/rakhofficial.pk" target="_blank" rel="noopener noreferrer">Explore Rakh's work ↗</a></article>
-<article class="paper"><span class="eyebrow">RESEARCH</span><h3>Asking better questions.</h3><p>Co-author of <em>From Headlines to Minds: The Agenda-Setting Power of One-Sided News</em>, a quantitative study of the influence of political headlines on Pakistani university students.</p><a href="https://doi.org/10.71085/sss.05.01.508" target="_blank" rel="noopener noreferrer">Read the research ↗</a></article>
-<article class="paper"><span class="eyebrow">WRITING</span><h3>Words are a medium, too.</h3><p>Poetry, essays and short fiction; lead compiler of <em>Karvaan: Tale of Solivagant Souls</em>. Published poem: <em>Unreasonable World</em> (Mahbubat, 2022).</p><a href="https://washamwaseem.substack.com/" target="_blank" rel="noopener noreferrer">Read my Substack ↗</a><br><a href="https://www.amazon.com/dp/B0BF192XXY" target="_blank" rel="noopener noreferrer">View the book ↗</a></article>
-</div>
-<div class="tools"><span class="eyebrow">MY TOOLBOX</span><div><span>Premiere Pro</span><span>After Effects</span><span>Photoshop</span><span>Illustrator</span><span>HTML / CSS / JS</span><span>Research</span><span>Writing & direction</span></div></div>
+<section class="design" id="design">
+<div class="section-intro"><span class="chapter">04 / THE POSTER WALL</span><h2>Some things<br><em>I designed.</em></h2><p>Social media artwork, posters and brand visuals. Tap a piece to have a closer look. :D</p></div>
+<div id="poster-wall" class="poster-wall"></div>
 </section>
-<footer id="contact"><div class="wrap footer-inner"><span class="eyebrow">END OF REEL / NEXT TAKE</span><h2>Let's make<br>something <em>mean.</em></h2><a class="primary" href="mailto:washamwaseem@gmail.com">Get in touch ↗</a><p>Washam Waseem · Lahore, Pakistan</p><a href="https://washamwaseem.substack.com/" target="_blank" rel="noopener noreferrer">Substack ↗</a><span class="footnote">Designed as a creative workbench. All project descriptions reflect work in development or completed as indicated.</span></div></footer>
+<section id="toolbox" class="toolbox">
+<div class="section-intro"><span class="chapter">05 / STUFF I USE</span><h2>My tiny <em>toolbox.</em></h2><p>Click a tool to see how it fits into what I make.</p></div>
+<div class="tool-shelf" id="tool-shelf" role="group" aria-label="Creative software"></div><div class="tool-note" id="tool-note" aria-live="polite"></div>
+</section>
+<section id="about" class="about">
+<div class="about-illustration"><svg viewBox="0 0 360 300" role="img" aria-label="A stick figure in a doodle-filled sketchbook"><rect x="20" y="20" width="320" height="260" rx="10" fill="#ffdb49" stroke="#171b46" stroke-width="3"/><g stroke="#171b46" stroke-width="3.5" filter="url(#rough)" fill="none"><use href="#stick" transform="translate(180 147) scale(1.65)"/><path d="M68 72l-20 23 22 22M89 72l20 23-22 22M251 80q32-30 47 0-18 20-47 0M253 213l23-28 14 14 10-7 16 21Z"/><use href="#star" transform="translate(65 215)"/><use href="#star" transform="translate(302 142)"/></g><text x="30" y="265" font-family="Caveat" font-size="22" fill="#171b46">a human, by the way :3</text></svg></div>
+<div><span class="chapter">06 / THE PERSON IN THE FRAME</span><h2>Oh, hi.<br>It's <em>me!</em></h2><p>I'm Washam Waseem, a writer, filmmaker and digital media creative from Lahore, Pakistan. I'm finishing my BS in Digital Communication and Media Technology at Government College University Lahore, expected in 2027.</p><p>I'm drawn to the spaces between writing, images and technology. I want to keep exploring how people experience stories.</p><div class="about-links"><a href="https://washamwaseem.substack.com/" target="_blank" rel="noopener noreferrer">Read my writing ↗</a><a href="https://doi.org/10.71085/sss.05.01.508" target="_blank" rel="noopener noreferrer">Read my media research ↗</a><a href="https://www.amazon.com/dp/B0BF192XXY" target="_blank" rel="noopener noreferrer">Karvaan, the book ↗</a></div></div>
+</section>
+<footer id="contact"><div><span class="chapter">THE END? NOPE.</span><h2>Let's make<br><em>something!</em></h2><p>Have an idea? I'd love to hear it. :)</p><a class="big-btn" href="mailto:washamwaseem@gmail.com">Say hello ✉</a></div><p class="hand">Made to be explored, not just read.<br>© Washam Waseem</p><a href="#top">Back to the top ↑</a></footer>
 </main>
-<dialog id="project-dialog" aria-labelledby="modal-title"><article class="modal-paper"><button class="close" aria-label="Close project" type="button">×</button><div id="modal-content"></div></article></dialog>
-<template id="storyboard-template"><figure class="evidence"><svg viewBox="0 0 640 230" role="img" aria-label="Storyboard concept, one central character compared with all six characters"><rect x="10" y="15" width="300" height="175" fill="#f3efe5" stroke="#272820"/><rect x="330" y="15" width="300" height="175" fill="#f3efe5" stroke="#272820"/><g stroke="#272820" fill="none" stroke-width="2"><path d="M140 160V120H180V160M140 160L136 181M180 160L184 181"/><circle cx="160" cy="80" r="13"/><path d="M160 93V135M144 115L160 103 176 115M160 135L149 160M160 135L171 160"/><g id="person"><circle cx="355" cy="87" r="9"/><path d="M355 96V128L345 151M355 128L365 151M342 113L355 101 368 113M339 152V122H371V152"/></g><use href="#person" x="49"/><use href="#person" x="98"/><use href="#person" x="147"/><use href="#person" x="196"/><use href="#person" x="245"/></g><g font-family="monospace" font-size="12" fill="#272820"><text x="10" y="210">01 / ONE STORY</text><text x="330" y="210">02 / EVERY STORY</text></g></svg><figcaption>Illustrated overview of the storyboard concept • pre-production draft</figcaption></figure></template>
-<noscript><p class="wrap">This portfolio uses JavaScript for the project archive and interactive lens. Enable JavaScript to explore these sections.</p></noscript>
-</body></html>
+<dialog id="viewer" aria-labelledby="viewer-title"><div class="viewer-inner"><button id="close-viewer" type="button" aria-label="Close viewer">×</button><div id="viewer-body"></div></div></dialog>
+<noscript><p>JavaScript makes the animations and media galleries work. Please enable it to explore the website.</p></noscript>
+</body>
+</html>
