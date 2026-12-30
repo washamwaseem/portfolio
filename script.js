@@ -54,13 +54,18 @@ const rakhSteps = [
   {title:"Launch & ongoing storytelling",description:"I plan pre-launch, launch and post-launch campaigns; write copy and captions, design posts, manage content schedules and website updates, and build the brand's ongoing social presence.",note:"launch day isn't the end :D",media:[["rakh-launch-01.jpg","Collection launch campaign"],["rakh-launch-02.jpg","Social media launch post"],["rakh-launch-03.jpg","Campaign continuation"]],video:"rakh-launch.mp4"}
 ];
 const tools = [
-  {id:"pr",name:"Premiere Pro",icon:"Pr",bg:"#00005b",fg:"#b7b9ff",description:"Video editing, building rhythm, arranging sequences and crafting the final story."},
+  {id:"pr",name:"Premiere Pro",icon:"Pr",bg:"#00005b",fg:"#b7b9ff",description:"Video editing, building rhythm and crafting the final story."},
   {id:"ae",name:"After Effects",icon:"Ae",bg:"#00005b",fg:"#b7b9ff",description:"Motion graphics, animation, compositing and visual effects."},
-  {id:"ps",name:"Photoshop",icon:"Ps",bg:"#001e36",fg:"#31a8ff",description:"Image editing, poster design, digital artwork and visual campaign composition."},
-  {id:"ai",name:"Illustrator",icon:"Ai",bg:"#300",fg:"#ff9a00",description:"Vector illustration, logo design, visual identities and graphic artwork."},
-  {id:"html",name:"HTML",bg:"#e34f26",fg:"white",description:"Structuring websites and turning ideas into interactive digital experiences."},
-  {id:"css",name:"CSS",bg:"#1572b6",fg:"white",description:"Responsive layouts, typography, colour, animation and visual interaction."},
-  {id:"js",name:"JavaScript",bg:"#f7df1e",fg:"#171b46",description:"Building the interactions that let a visitor explore a digital experience themselves."}
+  {id:"ps",name:"Photoshop",icon:"Ps",bg:"#001e36",fg:"#31a8ff",description:"Image editing, poster design and digital artwork."},
+  {id:"ai",name:"Illustrator",icon:"Ai",bg:"#330000",fg:"#ff9a00",description:"Vector illustration, logo design and visual identities."},
+  {id:"lr",name:"Lightroom",icon:"Lr",bg:"#001e36",fg:"#31a8ff",description:"Photo editing, colour grading and visual refinement."},
+  {id:"canva",name:"Canva",bg:"linear-gradient(135deg,#00c4cc,#7655e8)",fg:"white",iconHtml:'<svg viewBox="0 0 64 64" aria-hidden="true"><text x="32" y="36" text-anchor="middle" fill="white" font-family="Brush Script MT,cursive" font-size="17" font-style="italic" font-weight="bold">Canva</text></svg>',description:"Social media graphics, presentations and creative visual design."},
+  {id:"capcut",name:"CapCut",bg:"white",fg:"#111111",iconHtml:'<svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 16h38v7L13 44v4h38v-7L13 20z"/><path d="M13 24l38 20M51 20L13 41"/></g></svg>',description:"Short-form video editing, reels and visual storytelling."},
+  {id:"office",name:"Microsoft 365",bg:"white",fg:"#222",iconHtml:'<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="11" y="11" width="20" height="20" fill="#f25022"/><rect x="33" y="11" width="20" height="20" fill="#7fba00"/><rect x="11" y="33" width="20" height="20" fill="#00a4ef"/><rect x="33" y="33" width="20" height="20" fill="#ffb900"/></svg>',description:"Word, Excel and PowerPoint for documentation, research, planning and presentations."},
+  {id:"html",name:"HTML",bg:"#e34f26",fg:"white",description:"Structuring websites and digital experiences."},
+  {id:"css",name:"CSS",bg:"#1572b6",fg:"white",description:"Responsive layouts, typography, colour and animation."},
+  {id:"js",name:"JavaScript",bg:"#f7df1e",fg:"#171b46",description:"Building interactive digital experiences."},
+  {id:"github",name:"GitHub",icon:"GH",bg:"#24292f",fg:"white",description:"Managing website projects, version control and publishing with GitHub Pages."}
 ];
 const shapes={
   bus:'<rect x="33" y="54" width="186" height="106" rx="13" fill="#fff8e8"/><path d="M45 70H204V114H45zM98 70v44M151 70v44M45 134h160"/><circle cx="75" cy="163" r="16" fill="#171b46"/><circle cx="181" cy="163" r="16" fill="#171b46"/><g transform="translate(267 128) scale(.75)"><use href="#stick"/></g><path d="M241 51q23-30 44 1-22 18-44-1z" fill="#ed4962"/>',
@@ -308,7 +313,9 @@ tools.forEach((t,i)=>{
   const b=element("button","tool");b.type="button";b.setAttribute("aria-pressed","false");
   const icon=element("span","tool-icon "+(t.icon?"adobe":"code"));
   icon.style.background=t.bg;icon.style.color=t.fg;icon.setAttribute("aria-hidden","true");
-  if(t.icon)icon.textContent=t.icon;else icon.innerHTML=codeIcon(t);
+ if(t.iconHtml) icon.innerHTML = t.iconHtml;
+else if(t.icon) icon.textContent = t.icon;
+else icon.innerHTML = codeIcon(t);
   b.append(icon,element("span","",t.name));b.addEventListener("click",()=>chooseTool(i));shelf.append(b);
 });
 chooseTool(0);
