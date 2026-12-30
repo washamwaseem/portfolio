@@ -1,5 +1,4 @@
 "use strict";
-
 /* YOUR ASSETS
    Put the media files named below in a folder called assets beside index.html.
    You can use other names by changing only the file strings here.
